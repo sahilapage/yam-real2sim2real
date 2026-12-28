@@ -1,0 +1,7 @@
+robosimstudio @ git+https://github.com/robosimstudio/robosimstudio.git@c418751a39d524c67cb117af9ba20bb1f27c5efb
+torch
+torchvision
+numpy
+scipy
+pillow
+opencv-python-headless

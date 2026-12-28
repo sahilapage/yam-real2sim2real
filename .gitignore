@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+out/
+data/
+station/
+checkpoints/
+real_runs/
+closed/
+.DS_Store

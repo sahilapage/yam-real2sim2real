@@ -1,0 +1,27 @@
+newmtl pet
+Kd 0.79 0.83 0.83
+
+newmtl foot
+Kd 0.63 0.71 0.72
+
+newmtl rim
+Kd 0.91 0.94 0.92
+
+newmtl green
+Kd 0.02 0.47 0.31
+
+newmtl shadow
+Kd 0.01 0.31 0.22
+
+newmtl cream
+Kd 0.98 0.94 0.8
+
+newmtl amber
+Kd 0.98 0.55 0.09
+
+newmtl leaf
+Kd 0.15 0.38 0.16
+
+newmtl sage
+Kd 0.62 0.67 0.36
+

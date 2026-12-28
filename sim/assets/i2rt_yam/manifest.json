@@ -1,0 +1,64 @@
+{
+  "i2rt": "5d47b358bafb30c65e397f2ece506550a0db4594",
+  "arm_order": [
+    "left",
+    "right"
+  ],
+  "home": [
+    [
+      -0.4442,
+      0.593,
+      0.9592,
+      -1.0019,
+      -0.0124,
+      -0.0559,
+      0.0475,
+      0.0475
+    ],
+    [
+      0.4404,
+      0.5995,
+      0.9611,
+      -0.9691,
+      0.0074,
+      0.0628,
+      0.0475,
+      0.0475
+    ]
+  ],
+  "camera_xyzw": {
+    "left": [
+      -0.07043497874827354,
+      -7.656797959207373e-08,
+      -0.07700592901799351,
+      0.6903444546903957,
+      0.6903450168632488,
+      0.15304822013123723,
+      0.1530507559111074
+    ],
+    "right": [
+      -0.07043497874827354,
+      -7.656797959207373e-08,
+      -0.07700592901799351,
+      0.6903444546903957,
+      0.6903450168632488,
+      0.15304822013123723,
+      0.1530507559111074
+    ]
+  },
+  "hashes": {
+    "i2rt/i2rt/robot_models/arm/yam/yam.xml": "3aa4eb74d1f4ce14ae669f57d0fcc6752f0c0424e2779bafac9bccd4dd7e8eae",
+    "i2rt/i2rt/robot_models/gripper/linear_4310/linear_4310.xml": "1ae64edff48e7a1d1de727d90c2a77a98aa519796b72233a26f2c1ab1bf66652",
+    "i2rt/i2rt/robots/config/linear_4310.yml": "6126a94bbb48a16e1d067759ca157949fd6cb3ee958d60c6ef9bb22e865288b0",
+    "yambox-station.urdf": "2608acf90aea12116cf46d26d1abd3da88b288879be5de483fe71279159b45cb",
+    "i2rt/i2rt/robot_models/arm/yam/assets/base.stl": "d95a5aa0c06a5ef6da02788b0df5a14e4202c1ae8eb2771a7f6f8947e3a490c7",
+    "i2rt/i2rt/robot_models/arm/yam/assets/link1.stl": "41f7dfbd0471a0f96884c73782e82927f2bbc6aced9b55c0111da1b52d6e0c50",
+    "i2rt/i2rt/robot_models/arm/yam/assets/link2.stl": "067b51567a95a631d50fc02515bd045a2eb7f2f34489d5aec31d9f3f6ce58b30",
+    "i2rt/i2rt/robot_models/arm/yam/assets/link3.stl": "9650a114393881b54a68822ba3fb48fcd3318023ebecaf251e4f7804e91f801c",
+    "i2rt/i2rt/robot_models/arm/yam/assets/link4.stl": "42740ce2bb8693760a35dc6e9e8fe0981999c02d6bf167a465c9936acf41c557",
+    "i2rt/i2rt/robot_models/arm/yam/assets/link5.stl": "f70eb1191d6a1ccbb748a46fe8ba541f38094c9829fd1859300e70360c5a07c7",
+    "i2rt/i2rt/robot_models/gripper/linear_4310/assets/gripper.stl": "d949c401186197d842ca8f9b23bfcbf24bed8461b421df06093c65e4ead21f5d",
+    "i2rt/i2rt/robot_models/gripper/linear_4310/assets/tip_left.stl": "03d94f53d7b5e9e1871ea6f3925c68d7a2f894b08e0c575fa0b9ed4024684ff7",
+    "i2rt/i2rt/robot_models/gripper/linear_4310/assets/tip_right.stl": "8f620aae9c15e00e2ea4e5bf5e9a49e7edb2d23128b8955cfacc0da8da45c72f"
+  }
+}
